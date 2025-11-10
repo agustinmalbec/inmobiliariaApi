@@ -1,0 +1,6 @@
+@inmobiliariaApi_HostAddress = http://localhost:5054
+
+GET {{inmobiliariaApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
